@@ -52,7 +52,7 @@
 .about__list {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 30px;
+    gap: 9px;
 }
 
 .about__item {
@@ -103,4 +103,74 @@
 .about__content--safety span {
     color: #000;
     font-weight: 700;
+}
+
+
+@media (width < 1200px) {
+
+    .about {
+    padding-top: 60px;
+    /* внутренний отступ только сверху*/
+    padding-bottom: 60px;
+    /* внутренний отступ только снизу*/
+} 
+
+.about__content {
+    font-size: 22px;
+}
+
+.about__text {
+    max-width: 570px;
+}
+
+}
+
+
+@media (width < 768px) {
+
+.about {
+    padding-top: 40px;
+    /* внутренний отступ только сверху*/
+    padding-bottom: 40px;
+    /* внутренний отступ только снизу*/
+}    
+
+.about__wrapper {
+    padding-bottom: 166px;
+}
+
+.about__title {
+    font-size: 20px;
+    /* Размер букв*/
+    margin-bottom: 20px;   
+}
+
+.about__text {
+    margin-bottom: 30px;
+    /* внешний отступ только снизу*/
+}
+
+.about__wrapper::after {
+    top: auto;
+    bottom: 0;
+    left: 0;
+}
+
+.about__list {
+    grid-template-columns: none;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 9px;
+    
+}
+
+.about__item {
+    padding: 20px;
+    padding-bottom: 30px;
+    gap: 102px;
+}
+
+.about__content {
+    font-size: 20px;
+}
+
 }

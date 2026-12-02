@@ -1,4 +1,4 @@
-.price {
+.footer {
     padding-top: 30px;
 }
 
@@ -66,4 +66,59 @@
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: #fff;
+}
+
+
+@media (width < 1200px) {
+
+    .footer {
+        padding-top: 30px;
+    }
+
+}
+
+
+@media (width < 768px) {
+
+    .footer {
+        padding-top: 15px;
+    }
+
+    .footer__contact {
+        padding-block: 20px;
+    }
+
+    .contact__wrapper {
+        flex-direction: column;
+        /* Выстроит элементы в столбик */
+        gap: 12px;
+        align-items: center;
+    }
+
+    .footer__text {
+        font-size: 24px;
+    }
+
+    .footer__subfooter {
+        padding-top: 40px;
+        padding-bottom: 46px;
+    }
+
+    .footer__communication {
+        grid-template-columns: none;
+        grid-template-rows: 1fr auto;
+        gap: 40px;
+        padding-bottom: 46px;
+        border-bottom: 1px solid #6e6e6e;
+        margin-bottom: 16px;
+    }
+
+    .footer__list {
+        padding-inline: 0;
+        flex-direction: column;
+        /* Выстроит элементы в столбик */
+        gap: 26px;
+        padding-inline: none;
+    }
+
 }

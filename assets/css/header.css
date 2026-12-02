@@ -46,3 +46,11 @@
     margin-bottom: 0;
 }
 
+
+@media (width < 768px) {
+
+    .header__link--phone,
+    .header__menu {
+        display: none;
+    }
+}

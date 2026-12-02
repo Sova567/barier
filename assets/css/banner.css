@@ -12,13 +12,13 @@
 .banner__title {
     font-weight: 600;
     /* Жирность текста*/
-    font-size: 80px;
+    font-size: clamp(2rem, 0.9091rem + 5.4545vw, 5rem);
     /* Размер букв*/
     line-height: 100%;
     /* Межстрочный интервал*/
     color: #fff;
     /* Цвет текста*/
-    margin-bottom: 28px;
+    margin-bottom: 30px;
     /* внешний отступ только снизу*/
 }
 
@@ -56,4 +56,40 @@
 
 .banner__button:hover {
     background: #fff;
+}
+
+
+@media (width < 1200px) {
+
+    .banner {
+    padding-top: 120px;
+    /* внутренний отступ только сверху*/
+    padding-bottom: 60px;
+    /* внутренний отступ только снизу*/
+}
+
+}
+
+@media (width < 768px) {
+
+    .banner {
+    padding-top: 80px;
+    /* внутренний отступ только сверху*/
+    padding-bottom: 40px;
+    /* внутренний отступ только снизу*/
+}
+
+.banner__text {
+    font-size: 18px;
+    /* Размер букв*/
+    margin-bottom: 40px;
+}
+
+.banner__button {
+    font-size: 14px;
+    /* Размер букв*/
+    max-width: unset;
+    width: 100%;
+}
+
 }

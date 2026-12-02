@@ -64,3 +64,53 @@
 .price__table tr:nth-child(odd) {
     background-color: #f9f9f9;
 }
+
+
+@media (width < 1200px) {
+
+.price {
+    padding-top: 60px;
+    padding-bottom: 30px;
+}
+
+}
+
+
+@media (width < 768px) {
+
+.price {
+    padding-top: 40px;
+    padding-bottom: 15px;
+}
+
+.price__wrapper {
+    padding-bottom: 140px;
+}
+
+.price__wrapper::after {
+    top: auto;
+    bottom: 0;
+    left: 0;
+}
+
+.price__title {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.price__text {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.price__text span {
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.price__table td {
+    padding: 40px 20px;
+    font-size: 18px;
+}
+    
+}
