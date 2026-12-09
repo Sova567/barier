@@ -3,6 +3,7 @@
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+    background-attachment: fixed;
     padding-top: 152px;
     /* внутренний отступ только сверху*/
     padding-bottom: 266px;
@@ -77,6 +78,8 @@
     /* внутренний отступ только сверху*/
     padding-bottom: 40px;
     /* внутренний отступ только снизу*/
+    background-attachment: none;
+
 }
 
 .banner__text {

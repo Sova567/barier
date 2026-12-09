@@ -105,17 +105,21 @@
         content: none;
     }
 
-    .service__text--long {
-        max-width: 300px;
+    .service__info {
+        margin-right: 0;
     }
+
+    /* .service__text--long {
+        max-width: 300px;
+    } */
 
     .service__subtitle {
         max-width: 300px;
     }
 
     .service__photo {
-    width: 100%;
-}
+        width: 100%;
+    }
 
 }
 
@@ -135,6 +139,10 @@
 
     .service__text {
         font-size: 18px;
+    }
+
+    .service__info {
+        margin-right: 0;
     }
 
     .service__bottom {
@@ -160,6 +168,6 @@
     }
 
     .service__photo {
-    width: 100%;
-
+        width: 100%;
+    }
 }

@@ -119,6 +119,29 @@
     font-size: 22px;
 }
 
+.about__wrapper {
+    padding-bottom: 166px;
+}
+
+.about__wrapper::after {
+    top: auto;
+    bottom: 0;
+    left: 0;
+}
+
+.about__list {
+    grid-template-columns: none;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 9px;
+    
+}
+
+.about__item {
+    padding: 20px;
+    padding-bottom: 30px;
+    gap: 80px;
+}
+
 .about__text {
     max-width: 570px;
 }
@@ -166,7 +189,7 @@
 .about__item {
     padding: 20px;
     padding-bottom: 30px;
-    gap: 102px;
+    gap: 40px;
 }
 
 .about__content {

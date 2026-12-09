@@ -25,6 +25,14 @@
     color: #000;
 }
 
+.footer__text-phone {
+    transition: opacity 200ms;
+}
+
+.footer__text-phone:hover {
+    opacity: 50%;
+}
+
 .footer__communication {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -66,6 +74,11 @@
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: #fff;
+    transition: color 200ms;
+}
+
+.footer__link:hover {
+    color: #f0c631;
 }
 
 
